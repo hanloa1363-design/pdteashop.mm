@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173c2d">
+  <meta name="description" content="ရွှေရွက် လက်ဖက်ရည်ဆိုင် — လက်ဖက်ရည်၊ ကော်ဖီနှင့် မြန်မာ့မုန့်အရသာစုံ။">
+  <title>ရွှေရွက် | Tea & Taste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">ရွှေ</span><span>ရွှေရွက်<small>TEA & TASTE</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="navLinks">
+      <a href="#home">ပင်မစာမျက်နှာ</a><a href="#menu">မီနူး</a><a href="#story">ကျွန်ုပ်တို့အကြောင်း</a><a href="#contact">ဆက်သွယ်ရန်</a>
+    </nav>
+    <button class="cart-button" id="cartOpen">အော်ဒါ <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A LITTLE CUP OF HAPPINESS</p>
+        <h1>နေ့ရက်တိုင်းကို<br><em>အရသာရှိစေမယ်။</em></h1>
+        <p class="hero-text">လက်ဖက်ရည်တစ်ခွက်ရဲ့ နွေးထွေးမှု၊ မြန်မာ့မုန့်တွေရဲ့ ရိုးရာအရသာ။ သင့်ရဲ့ အနားယူချိန်လေးကို ပိုပြီးပြည့်စုံစေဖို့ပါ။</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#menu">မီနူးကြည့်မယ် <span>↗</span></a><a class="text-link" href="#story">ကျွန်ုပ်တို့အကြောင်း →</a></div>
+        <div class="hero-note"><div class="avatars"><span>☕</span><span>🍵</span><span>🥐</span></div><p><strong>Freshly made</strong><br><small>နေ့စဉ် လတ်ဆတ်စွာ ပြင်ဆင်သည်</small></p></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"></div><div class="photo-label"><span>✦</span><div><strong>Made with care</strong><small>Every cup, every day</small></div></div>
+        <div class="round-stamp">GOOD<br>TEA<br>GOOD<br>MOOD</div>
+      </div>
+      <div class="hero-bottom"><span>01 / 03</span><span>SCROLL TO EXPLORE ↓</span><span>EST. WITH LOVE</span></div>
+    </section>
+
+    <section class="intro-strip">
+      <span>လတ်ဆတ်မှု</span><b>✳</b><span>ရိုးရာအရသာ</span><b>✳</b><span>နွေးထွေးမှု</span><b>✳</b><span>နေ့စဉ်ပျော်ရွှင်မှု</span>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">OUR MENU / 01</p><h2>အရသာရှိတဲ့ <em>ရွေးချယ်မှုများ</em></h2></div><p>သင်နှစ်သက်ရာကို ရွေးချယ်ပြီး<br>အော်ဒါတင်လိုက်ပါ။</p></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="all">အားလုံး</button><button class="filter" data-category="tea">လက်ဖက်ရည်</button><button class="filter" data-category="coffee">ကော်ဖီ</button><button class="filter" data-category="food">မုန့် & အစားအစာ</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image"></div>
+      <div class="story-copy"><p class="eyebrow">OUR LITTLE STORY / 02</p><h2>ရိုးရိုးလေးနဲ့<br><em>အမှတ်တရဖြစ်စေဖို့။</em></h2><p>လက်ဖက်ရည်ဆိုင်ဆိုတာ အရသာကောင်းတဲ့ သောက်စရာတွေရှိရုံတင်မကပါဘူး။ မိတ်ဆွေတွေဆုံဆည်းရာ၊ စကားတွေဖလှယ်ရာ၊ ခဏတာအနားယူရာ နေရာလေးတစ်ခုပါ။</p><a class="btn btn-light" href="#contact">လာရောက်လည်ပတ်ရန် ↗</a></div>
+    </section>
+
+    <section class="promise section-pad">
+      <p class="eyebrow">WHY SHWE YWET</p><h2>ခွက်တိုင်းမှာ <em>ဂရုစိုက်မှု</em> ပါဝင်တယ်။</h2>
+      <div class="promise-grid"><article><span>✳</span><h3>လတ်ဆတ်သော</h3><p>နေ့စဉ် လတ်ဆတ်တဲ့ ပါဝင်ပစ္စည်းများကို အသုံးပြုသည်။</p></article><article><span>♡</span><h3>စိတ်ရင်းစေတနာ</h3><p>အော်ဒါတိုင်းကို ဂရုတစိုက် ပြင်ဆင်ပေးသည်။</p></article><article><span>☼</span><h3>နွေးထွေးသောနေရာ</h3><p>မိတ်ဆွေ၊ မိသားစုတို့နဲ့ အေးအေးဆေးဆေး အနားယူနိုင်သည်။</p></article></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div><p class="eyebrow">COME SAY HELLO / 03</p><h2>လက်ဖက်ရည်တစ်ခွက်နဲ့<br><em>တွေ့ဆုံကြမယ်။</em></h2></div><div class="contact-details"><p>📍 ဆိုင်လိပ်စာ — သင့်ဆိုင်လိပ်စာ ထည့်ရန်</p><p>☎ ဖုန်း — သင့်ဖုန်းနံပါတ် ထည့်ရန်</p><p>🕘 ဖွင့်ချိန် — မနက် ၇:၀၀ မှ ည ၈:၀၀</p><a class="btn btn-primary" href="#menu">မီနူးကို ရွေးချယ်မယ် ↗</a></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">ရွှေ</span><span>ရွှေရွက်<small>TEA & TASTE</small></span></a><p>Made with ☕ & love. © <span id="year"></span> Shwe Ywet Tea Shop.</p><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart">
+    <div class="cart-head"><div><p class="eyebrow">YOUR ORDER</p><h2>သင့်အော်ဒါ</h2></div><button id="cartClose" class="close-btn" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">အော်ဒါ မရှိသေးပါ။ မီနူးထဲမှ ရွေးချယ်လိုက်ပါ။</p></div>
+    <div class="cart-footer"><div class="total-line"><span>စုစုပေါင်း</span><strong id="cartTotal">0 Ks</strong></div><button class="btn btn-primary checkout-btn" id="checkoutBtn">အော်ဒါအကျဉ်းချုပ် ကူးယူမယ် ↗</button><small>ဤ Demo သည် အော်ဒါအကျဉ်းချုပ်ကို ကူးယူပေးခြင်းသာ ဖြစ်သည်။</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
